@@ -1,0 +1,18 @@
+# Compiled files
+*.o
+*.out
+generative_art
+transformations
+
+# IDE files
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build directories
+build/
+cmake-build-*/
